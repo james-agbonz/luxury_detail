@@ -1,0 +1,94 @@
+{
+  "HomePage": {
+    "hero": {
+      "title": "Services de Détail Luxueux",
+      "subtitle": "Soins premium pour votre maison, bureau et véhicule",
+      "cta": "Demander un Devis"
+    },
+    "services": {
+      "title": "Nos Services",
+      "homeCleaning": {
+        "name": "Nettoyage Résidentiel",
+        "description": "Nettoyage résidentiel sur mesure adapté à votre style de vie"
+      },
+      "officeCleaning": {
+        "name": "Nettoyage de Bureaux",
+        "description": "Nettoyage commercial professionnel pour espaces premium"
+      },
+      "carDetailing": {
+        "name": "Esthétique Automobile",
+        "description": "Soins automobiles méticuleux et restauration"
+      },
+      "tireChange": {
+        "name": "Changement de Pneus",
+        "description": "Service de pneus expert à votre convenance"
+      }
+    },
+    "howItWorks": {
+      "title": "Comment Ça Marche",
+      "step1": {
+        "title": "Demander un Devis",
+        "description": "Partagez vos besoins via notre formulaire simple"
+      },
+      "step2": {
+        "title": "Proposition Sur Mesure",
+        "description": "Recevez un plan de service et tarification personnalisés"
+      },
+      "step3": {
+        "title": "Service Premium",
+        "description": "Vivez l'excellence livrée à votre emplacement"
+      }
+    },
+    "locations": {
+      "title": "Zones de Service",
+      "description": "Desservant Montréal et les environs"
+    },
+    "emailCapture": {
+      "title": "Restez Informé",
+      "subtitle": "Mises à jour exclusives et offres saisonnières",
+      "placeholder": "Entrez votre courriel",
+      "button": "S'abonner"
+    }
+  },
+  "BookingPage": {
+    "title": "Demander un Devis",
+    "subtitle": "Parlez-nous de vos besoins",
+    "steps": {
+      "service": "Choisir le Service",
+      "details": "Détails du Service",
+      "contact": "Coordonnées",
+      "review": "Réviser la Demande"
+    },
+    "serviceSelection": {
+      "title": "Quel service avez-vous besoin?",
+      "homeCleaning": "Nettoyage Résidentiel",
+      "officeCleaning": "Nettoyage de Bureaux",
+      "carDetailing": "Esthétique Automobile",
+      "tireChange": "Changement de Pneus"
+    },
+    "details": {
+      "title": "Parlez-nous de vos besoins",
+      "description": "Description",
+      "descriptionPlaceholder": "Décrivez ce dont vous avez besoin...",
+      "preferredDate": "Date Préférée",
+      "location": "Emplacement"
+    },
+    "contact": {
+      "title": "Comment pouvons-nous vous joindre?",
+      "name": "Nom Complet",
+      "email": "Courriel",
+      "phone": "Numéro de Téléphone",
+      "preferredContact": "Méthode de Contact Préférée"
+    },
+    "navigation": {
+      "back": "Retour",
+      "next": "Continuer",
+      "submit": "Soumettre la Demande"
+    }
+  },
+  "Common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès"
+  }
+}
