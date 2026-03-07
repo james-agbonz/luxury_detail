@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Award, Users, Target, Heart, CheckCircle2 } from "lucide-react"
@@ -87,10 +88,13 @@ export default function AboutPage() {
               </div>
 
               <div className="relative aspect-[4/3] rounded-lg overflow-hidden bg-muted">
-                <div className="absolute inset-0 bg-gradient-to-br from-accent/20 to-accent/5" />
-                <div className="absolute inset-0 flex items-center justify-center text-muted-foreground/50">
-                  Team Image
-                </div>
+                <Image
+                  src="/images/about-team.jpg"
+                  alt="Luxury Detailing Team"
+                  fill
+                  className="object-cover"
+                  quality={85}
+                />
               </div>
             </div>
           </div>

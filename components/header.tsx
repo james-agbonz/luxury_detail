@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -20,10 +21,8 @@ export function Header() {
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <span className="font-serif text-2xl font-bold text-accent">
-              Luxury Detailing
-            </span>
+          <Link href="/" className="flex items-center">
+            <Image src="/images/logo.png" alt="Luxury Detailing" width={120} height={36} className="h-10 w-auto object-contain" unoptimized />
           </Link>
 
           {/* Desktop Navigation */}

@@ -10,6 +10,10 @@ const _playfair = Playfair_Display({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'Luxury Detailing Services | Premium Home, Office & Car Care',
   description: 'Premium detailing and maintenance for homes, offices, and vehicles. Trusted for precision, discretion, and exceptional care.',
+  icons: {
+    icon: '/favicon.png',
+    apple: '/favicon.png',
+  },
 }
 
 export default function RootLayout({

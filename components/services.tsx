@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Check } from "lucide-react"
 
@@ -14,7 +15,7 @@ export function Services() {
         "Window and glass cleaning",
         "Dusting and surface care",
       ],
-      image: "/images/home-cleaning.jpg",
+      image: "/images/residential-cleaning.jpg",
     },
     {
       title: "Commercial Detailing",
@@ -26,7 +27,7 @@ export function Services() {
         "Restroom sanitization",
         "Carpet and upholstery care",
       ],
-      image: "/images/office-cleaning.jpg",
+      image: "/images/commercial-detailing.jpg",
     },
     {
       title: "Automotive Excellence",
@@ -38,7 +39,7 @@ export function Services() {
         "Leather conditioning",
         "Engine bay cleaning",
       ],
-      image: "/images/car-detailing.jpg",
+      image: "/images/automotive-excellence.jpg",
     },
     {
       title: "Tire Services",
@@ -50,7 +51,7 @@ export function Services() {
         "Wheel alignment",
         "Tire storage solutions",
       ],
-      image: "/images/tire-service.jpg",
+      image: "/images/tire-services.jpg",
     },
   ]
 
@@ -81,11 +82,13 @@ export function Services() {
                   index % 2 === 1 ? "lg:order-2" : ""
                 }`}
               >
-                <div className="absolute inset-0 bg-gradient-to-br from-accent/20 to-accent/5" />
-                {/* Placeholder for image */}
-                <div className="absolute inset-0 flex items-center justify-center text-muted-foreground/50">
-                  Service Image
-                </div>
+                <Image
+                  src={service.image}
+                  alt={service.title}
+                  fill
+                  className="object-cover"
+                  quality={85}
+                />
               </div>
 
               {/* Content */}

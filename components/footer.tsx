@@ -1,5 +1,6 @@
 import Link from "next/link"
-import { Facebook, Instagram, Twitter, Linkedin } from "lucide-react"
+import Image from "next/image"
+import { Facebook, Instagram, Twitter, Linkedin, Phone, Mail } from "lucide-react"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -33,14 +34,22 @@ export function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <Link href="/" className="inline-block mb-4">
-              <span className="font-serif text-2xl font-bold text-accent">
-                Luxury Detailing
-              </span>
+              <Image src="/images/logo.png" alt="Luxury Detailing" width={80} height={24} className="object-contain" />
             </Link>
             <p className="text-muted-foreground mb-4 max-w-sm">
               Premium home, office, and automotive detailing services that bring luxury
               and precision to every corner of your life.
             </p>
+            <div className="flex items-center gap-4 mb-4">
+              <a href="tel:+15145899123" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent">
+                <Phone className="h-4 w-4" />
+                514 589-9123
+              </a>
+              <a href="mailto:luxurydetail@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-accent">
+                <Mail className="h-4 w-4" />
+                luxurydetail@gmail.com
+              </a>
+            </div>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (
                 <a

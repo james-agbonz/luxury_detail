@@ -26,14 +26,14 @@ export function Contact() {
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      value: "514 589-9123",
+      href: "tel:+15145899123",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@luxurydetailing.com",
-      href: "mailto:info@luxurydetailing.com",
+      value: "luxurydetail@gmail.com",
+      href: "mailto:luxurydetail@gmail.com",
     },
     {
       icon: MapPin,

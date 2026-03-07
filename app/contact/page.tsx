@@ -28,14 +28,14 @@ export default function ContactPage() {
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      value: "514 589-9123",
+      href: "tel:+15145899123",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@luxurydetailing.com",
-      href: "mailto:info@luxurydetailing.com",
+      value: "luxurydetail@gmail.com",
+      href: "mailto:luxurydetail@gmail.com",
     },
     {
       icon: MapPin,
@@ -109,11 +109,18 @@ export default function ContactPage() {
                   ))}
                 </div>
 
-                {/* Map Placeholder */}
-                <div className="mt-8 aspect-[16/9] rounded-lg overflow-hidden bg-muted border border-border">
-                  <div className="w-full h-full flex items-center justify-center text-muted-foreground/50">
-                    Map Placeholder
-                  </div>
+                {/* Map */}
+                <div className="mt-8 aspect-[16/9] rounded-lg overflow-hidden border border-border">
+                  <iframe
+                    title="Downtown Montreal Map"
+                    src="https://www.google.com/maps/embed?q=45.4982,-73.5871&zoom=16&maptype=roadmap"
+                    width="100%"
+                    height="100%"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="border-0"
+                  />
                 </div>
               </div>
 
@@ -211,7 +218,7 @@ export default function ContactPage() {
                   },
                   {
                     question: "How do I book a service?",
-                    answer: "You can book through our contact form, by phone, or email. We'll confirm your appointment within 24 hours.",
+                    answer: "You can book through our contact form, by phone at 514 589-9123, or email at luxurydetail@gmail.com. We'll confirm your appointment within 24 hours.",
                   },
                   {
                     question: "What payment methods do you accept?",

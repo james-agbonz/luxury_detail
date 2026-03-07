@@ -1,15 +1,42 @@
+"use client"
+
+import { useRef } from "react"
+import Image from "next/image"
+import { motion, useInView } from "framer-motion"
+
+const partners = [
+  { name: "GY3", logo: "/images/partners/gy3.svg" },
+  { name: "Erodev Technologies", logo: "/images/partners/erodev.jpg" },
+  { name: "Four Seasons Montreal", logo: "/images/partners/fourseasons.svg" },
+  { name: "Concordia University", logo: "/images/partners/concordia.svg" },
+]
+
+function PartnerLogo({ logo, name }: { logo: string; name: string }) {
+  return (
+    <div className="flex-shrink-0 mx-8 md:mx-12 group">
+      <div className="relative h-16 w-32 md:h-20 md:w-40 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-out">
+        <Image
+          src={logo}
+          alt={name}
+          fill
+          className="object-contain"
+          unoptimized={logo.endsWith(".jpg") || logo.endsWith(".svg") || logo.endsWith(".png")}
+        />
+      </div>
+    </div>
+  )
+}
+
 export function Partnerships() {
-  const partners = [
-    { name: "Premium Brands", logo: "/images/partner-1.png" },
-    { name: "Quality Products", logo: "/images/partner-2.png" },
-    { name: "Industry Leaders", logo: "/images/partner-3.png" },
-    { name: "Trusted Partners", logo: "/images/partner-4.png" },
-  ]
+  const containerRef = useRef<HTMLDivElement>(null)
+  const isInView = useInView(containerRef, { once: true, amount: 0.3 })
+
+  const duplicatedPartners = [...partners, ...partners, ...partners]
 
   return (
-    <section className="py-24 bg-background border-y border-border">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-12">
+    <section className="py-24 bg-background border-y border-border overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+        <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-4">
             Our Partners
           </h2>
@@ -18,24 +45,34 @@ export function Partnerships() {
             and products.
           </p>
         </div>
+      </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          {partners.map((partner, index) => (
-            <div
-              key={index}
-              className="flex items-center justify-center p-6 rounded-lg bg-muted/30 border border-border hover:border-accent/50 transition-colors"
-            >
-              <div className="text-center">
-                <div className="w-24 h-24 mx-auto mb-2 rounded-lg bg-muted flex items-center justify-center">
-                  <span className="text-xs text-muted-foreground">Logo</span>
-                </div>
-                <span className="text-sm font-medium text-foreground/80">
-                  {partner.name}
-                </span>
-              </div>
-            </div>
+      <div ref={containerRef} className="relative">
+        <div className="absolute left-0 top-0 bottom-0 w-24 md:w-48 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-24 md:w-48 bg-gradient-to-l from-background to-transparent z-10 pointer-events-none" />
+        
+        <motion.div
+          className="flex"
+          animate={{
+            x: ["0%", "-25%"],
+          }}
+          transition={{
+            x: {
+              repeat: Infinity,
+              repeatType: "loop",
+              duration: 25,
+              ease: "linear",
+            },
+          }}
+        >
+          {duplicatedPartners.map((partner, index) => (
+            <PartnerLogo
+              key={`${partner.name}-${index}`}
+              logo={partner.logo}
+              name={partner.name}
+            />
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   )
